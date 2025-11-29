@@ -1,4 +1,4 @@
-name = "foxcloud"
+name = "vpnvless"
 main = "dist/worker.js"
 compatibility_date = "2024-09-23"
 
